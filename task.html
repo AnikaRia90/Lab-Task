@@ -1,0 +1,54 @@
+<html>
+<head>
+  
+  <title>Job Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <form id="jobForm">
+    <h1>Job Application</h1>
+    <p class="subheading">Join our team and build your career with us</p>
+	<label for="fullname">Full Name </label>
+    <input type="text" id="fullname" placeholder="" />
+	<br><br>
+
+    <label for="email">Email Address </label>
+    <input type="email" id="email" placeholder="anika@email.com" />
+	<br><br>
+
+    <label for="phone">Phone Number </label>
+    <input type="number" id="phone" placeholder="11-digit phone number" />
+	<br><br>
+
+    <label for="password">Create Account Password *</label>
+    <input type="password" id="password" placeholder="Create a strong password" />
+	<br><br>
+	<label for="">Experience Level </label>
+   <select id="experience">
+      <option value="">Select your experience level</option>
+      <option value="Entry Level">Entry Level (0 to 2 years)</option>
+      <option value="Mid Level">Mid Level (3 to 5 years)</option>
+      <option value="Senior Level">Senior Level (6 to 10 years)</option>
+      <option value="Executive">Executive (10+ years)</option>
+    </select>
+	<br><br>
+	
+
+    <label for="salary">Expected Salary (Annual) </label>
+    <input type="number" id="salary" placeholder="$" />
+	<br><br>
+	<label class="terms">
+    <input type="checkbox" id="terms" />I agree to the Terms & Conditions</label>
+	<br><br>
+
+    <button type="submit">SUBMIT APPLICATION</button>
+	<br><br>
+
+	
+	
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
